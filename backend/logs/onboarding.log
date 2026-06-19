@@ -1,0 +1,250 @@
+{"timestamp":"2026-06-19T06:19:00.307Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T06:19:01.780Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T06:19:01.790Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T06:19:12.582Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/health"}
+{"timestamp":"2026-06-19T06:19:12.893Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:19:13.387Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: 49de4778-f8db-45cf-a5cf-58cf8c7cfc08"}
+{"timestamp":"2026-06-19T06:19:13.398Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:19:13.399Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending create employee request to SuccessFactors. User ID: emp_898741"}
+{"timestamp":"2026-06-19T06:19:13.399Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:19:15.485Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Successfully created user in SuccessFactors. User ID: emp_898741"}
+{"timestamp":"2026-06-19T06:19:15.584Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending Team Slack notification for Jane Cyberonite"}
+{"timestamp":"2026-06-19T06:19:15.583Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"SUCCESSFACTORS","status":"SUCCESS","message":"SuccessFactors employee created with ID: emp_898741"}
+{"timestamp":"2026-06-19T06:19:15.584Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"TEAM_SLACK","status":"PENDING","message":"Beginning Team Slack Notification step."}
+{"timestamp":"2026-06-19T06:19:15.584Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:19:15.595Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"HR_SLACK","status":"PENDING","message":"Beginning HR Slack Notification step."}
+{"timestamp":"2026-06-19T06:19:15.595Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending HR Slack notification for Jane Cyberonite"}
+{"timestamp":"2026-06-19T06:19:15.596Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:19:15.594Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"TEAM_SLACK","status":"SUCCESS","message":"Team Slack Notification sent."}
+{"timestamp":"2026-06-19T06:19:15.638Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"HR_SLACK","status":"SUCCESS","message":"HR Slack Notification sent."}
+{"timestamp":"2026-06-19T06:19:15.638Z","requestId":"49de4778-f8db-45cf-a5cf-58cf8c7cfc08","employeeEmail":"jane.cyberonite.1781849952597@example.com","step":"WORKFLOW","status":"COMPLETE","message":"Workflow completed successfully."}
+{"timestamp":"2026-06-19T06:19:15.662Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:19:15.675Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Idempotency hit for email: jane.cyberonite.1781849952597@example.com. Returning existing request: 49de4778-f8db-45cf-a5cf-58cf8c7cfc08"}
+{"timestamp":"2026-06-19T06:19:15.689Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:19:15.706Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: a37d65dd-73c4-4863-96f6-e7620aecf8f5"}
+{"timestamp":"2026-06-19T06:19:15.749Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:19:15.749Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:19:15.770Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"SUCCESSFACTORS","status":"FAILED","message":"SuccessFactors failed: Simulated SuccessFactors failure (operator enabled)"}
+{"timestamp":"2026-06-19T06:19:15.777Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding/retry/a37d65dd-73c4-4863-96f6-e7620aecf8f5"}
+{"timestamp":"2026-06-19T06:19:15.785Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Retrying onboarding workflow for RequestId: a37d65dd-73c4-4863-96f6-e7620aecf8f5"}
+{"timestamp":"2026-06-19T06:19:15.790Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=failed, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:19:15.790Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:19:15.790Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending create employee request to SuccessFactors. User ID: emp_879586"}
+{"timestamp":"2026-06-19T06:19:16.879Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Successfully created user in SuccessFactors. User ID: emp_879586"}
+{"timestamp":"2026-06-19T06:19:16.890Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"TEAM_SLACK","status":"PENDING","message":"Beginning Team Slack Notification step."}
+{"timestamp":"2026-06-19T06:19:16.889Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"SUCCESSFACTORS","status":"SUCCESS","message":"SuccessFactors employee created with ID: emp_879586"}
+{"timestamp":"2026-06-19T06:19:16.890Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending Team Slack notification for Error-Prone Dev"}
+{"timestamp":"2026-06-19T06:19:16.890Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:19:16.898Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"TEAM_SLACK","status":"SUCCESS","message":"Team Slack Notification sent."}
+{"timestamp":"2026-06-19T06:19:16.899Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"HR_SLACK","status":"PENDING","message":"Beginning HR Slack Notification step."}
+{"timestamp":"2026-06-19T06:19:16.899Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending HR Slack notification for Error-Prone Dev"}
+{"timestamp":"2026-06-19T06:19:16.899Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:19:16.907Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"WORKFLOW","status":"COMPLETE","message":"Workflow completed successfully."}
+{"timestamp":"2026-06-19T06:19:16.906Z","requestId":"a37d65dd-73c4-4863-96f6-e7620aecf8f5","employeeEmail":"error.dev.1781849955683@example.com","step":"HR_SLACK","status":"SUCCESS","message":"HR Slack Notification sent."}
+{"timestamp":"2026-06-19T06:33:44.306Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T06:33:44.461Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T06:33:44.466Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T06:33:52.826Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:34:07.831Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:34:23.948Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:34:25.994Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /"}
+{"timestamp":"2026-06-19T06:34:37.832Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:34:52.819Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:35:07.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:35:26.956Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:35:56.701Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:36:07.823Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:36:27.359Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:37:03.759Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:37:03.770Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:37:26.827Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:38:27.062Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:39:26.831Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:40:26.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:41:26.853Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:42:31.485Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:43:27.358Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:44:26.824Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:44:37.936Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:54:30.621Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T06:54:30.875Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T06:54:30.883Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T06:55:00.863Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/health"}
+{"timestamp":"2026-06-19T06:55:01.015Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:55:01.111Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: c1c48cc4-d66c-40cb-a792-8ffdb51d80d8"}
+{"timestamp":"2026-06-19T06:55:01.117Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:55:01.117Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:55:01.117Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending create employee request to SuccessFactors. User ID: emp_854764"}
+{"timestamp":"2026-06-19T06:55:02.834Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Successfully created user in SuccessFactors. User ID: emp_854764"}
+{"timestamp":"2026-06-19T06:55:02.894Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"SUCCESSFACTORS","status":"SUCCESS","message":"SuccessFactors employee created with ID: emp_854764"}
+{"timestamp":"2026-06-19T06:55:02.894Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"TEAM_SLACK","status":"PENDING","message":"Beginning Team Slack Notification step."}
+{"timestamp":"2026-06-19T06:55:02.894Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:55:02.894Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending Team Slack notification for Jane Cyberonite"}
+{"timestamp":"2026-06-19T06:55:02.898Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"TEAM_SLACK","status":"SUCCESS","message":"Team Slack Notification sent."}
+{"timestamp":"2026-06-19T06:55:02.898Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"HR_SLACK","status":"PENDING","message":"Beginning HR Slack Notification step."}
+{"timestamp":"2026-06-19T06:55:02.898Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending HR Slack notification for Jane Cyberonite"}
+{"timestamp":"2026-06-19T06:55:02.898Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:55:02.905Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"WORKFLOW","status":"COMPLETE","message":"Workflow completed successfully."}
+{"timestamp":"2026-06-19T06:55:02.914Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:55:02.905Z","requestId":"c1c48cc4-d66c-40cb-a792-8ffdb51d80d8","employeeEmail":"jane.cyberonite.1781852100889@example.com","step":"HR_SLACK","status":"SUCCESS","message":"HR Slack Notification sent."}
+{"timestamp":"2026-06-19T06:55:02.919Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Idempotency hit for email: jane.cyberonite.1781852100889@example.com. Returning existing request: c1c48cc4-d66c-40cb-a792-8ffdb51d80d8"}
+{"timestamp":"2026-06-19T06:55:02.927Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T06:55:02.950Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: 0fda09d3-026e-4cda-ace9-02368545afa8"}
+{"timestamp":"2026-06-19T06:55:02.955Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:55:02.955Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:55:02.960Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"SUCCESSFACTORS","status":"FAILED","message":"SuccessFactors failed: Simulated SuccessFactors failure (operator enabled)"}
+{"timestamp":"2026-06-19T06:55:02.968Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding/retry/0fda09d3-026e-4cda-ace9-02368545afa8"}
+{"timestamp":"2026-06-19T06:55:02.976Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Retrying onboarding workflow for RequestId: 0fda09d3-026e-4cda-ace9-02368545afa8"}
+{"timestamp":"2026-06-19T06:55:02.982Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=failed, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T06:55:02.982Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending create employee request to SuccessFactors. User ID: emp_177692"}
+{"timestamp":"2026-06-19T06:55:02.982Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T06:55:04.378Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Successfully created user in SuccessFactors. User ID: emp_177692"}
+{"timestamp":"2026-06-19T06:55:04.389Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"SUCCESSFACTORS","status":"SUCCESS","message":"SuccessFactors employee created with ID: emp_177692"}
+{"timestamp":"2026-06-19T06:55:04.389Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"TEAM_SLACK","status":"PENDING","message":"Beginning Team Slack Notification step."}
+{"timestamp":"2026-06-19T06:55:04.389Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending Team Slack notification for Error-Prone Dev"}
+{"timestamp":"2026-06-19T06:55:04.389Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:55:04.392Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"TEAM_SLACK","status":"SUCCESS","message":"Team Slack Notification sent."}
+{"timestamp":"2026-06-19T06:55:04.392Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"HR_SLACK","status":"PENDING","message":"Beginning HR Slack Notification step."}
+{"timestamp":"2026-06-19T06:55:04.393Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending HR Slack notification for Error-Prone Dev"}
+{"timestamp":"2026-06-19T06:55:04.393Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"[MOCKED SLACK] Webhook URL is empty or mock. Message logged below:"}
+{"timestamp":"2026-06-19T06:55:04.396Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"WORKFLOW","status":"COMPLETE","message":"Workflow completed successfully."}
+{"timestamp":"2026-06-19T06:55:04.396Z","requestId":"0fda09d3-026e-4cda-ace9-02368545afa8","employeeEmail":"error.dev.1781852102923@example.com","step":"HR_SLACK","status":"SUCCESS","message":"HR Slack Notification sent."}
+{"timestamp":"2026-06-19T06:55:26.826Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:56:26.818Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:57:26.829Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:58:26.822Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T06:59:26.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:00:26.825Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:01:26.836Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:02:26.823Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:03:26.821Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:04:26.831Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:05:26.833Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:06:26.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:07:26.831Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:08:26.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:09:26.825Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:27:09.242Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T07:27:09.967Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T07:27:10.007Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T07:27:10.012Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T07:27:26.829Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:28:26.822Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:29:26.823Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T07:30:26.825Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:28:24.785Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T08:28:25.653Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T08:28:25.707Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T08:28:25.713Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T08:28:27.236Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:29:26.822Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:30:05.502Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:30:05.510Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:30:26.853Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:30:33.065Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T08:30:33.126Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: 88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:30:33.140Z","requestId":"88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7","employeeEmail":"alex.johnson.test.2026@example.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T08:30:33.141Z","requestId":"88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7","employeeEmail":"alex.johnson.test.2026@example.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T08:30:33.141Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Sending create employee request to SuccessFactors. User ID: emp_947583"}
+{"timestamp":"2026-06-19T08:31:40.157Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Connecting to MongoDB at mongodb://127.0.0.1:27017/integrtr..."}
+{"timestamp":"2026-06-19T08:31:40.206Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"MongoDB Connected successfully."}
+{"timestamp":"2026-06-19T08:31:40.209Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Integrtr API Server successfully running on port 5000"}
+{"timestamp":"2026-06-19T08:31:48.892Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:31:48.918Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:31:55.010Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:31:55.034Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:32:02.823Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:02.851Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:17.835Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:24.116Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:24.132Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:26.827Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:36.077Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:36.088Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:32:51.087Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:33:06.093Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:33:21.090Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:33:26.909Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:33:36.082Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:33:51.097Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:34:06.086Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:34:21.088Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:34:26.826Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:34:36.089Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:34:51.094Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:35:06.090Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:35:21.083Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:35:26.872Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:35:36.090Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:35:51.098Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:36:06.096Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:36:21.097Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:36:26.825Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:36:36.097Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:36:51.097Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:06.098Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:21.088Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:27.806Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:30.851Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:30.862Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:33.132Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:37:33.173Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:37:36.083Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:37:41.132Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/88d1d8c1-1c3f-4ae0-8062-1dfd2f9e66a7"}
+{"timestamp":"2026-06-19T08:37:51.094Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:38:06.081Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:38:21.092Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:38:26.821Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:38:36.088Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:38:51.081Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:39:06.093Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:39:21.090Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:39:26.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:39:36.093Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:39:51.090Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:06.088Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:13.218Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:13.229Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:26.862Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:28.214Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:43.217Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:40:58.213Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:41:13.216Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:41:26.839Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:41:28.222Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:41:43.819Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:41:58.826Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:42:13.826Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:42:26.906Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:42:28.253Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:42:43.218Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:42:58.215Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:43:02.771Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/0fda09d3-026e-4cda-ace9-02368545afa8"}
+{"timestamp":"2026-06-19T08:43:02.793Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/0fda09d3-026e-4cda-ace9-02368545afa8"}
+{"timestamp":"2026-06-19T08:43:21.572Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:43:21.584Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:43:26.833Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:43:36.588Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:44:22.633Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"POST /api/onboarding"}
+{"timestamp":"2026-06-19T08:44:22.772Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"Onboarding ledger record created. RequestId: a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:22.774Z","requestId":"a01102ee-667b-4697-bf62-08763dccbae5","employeeEmail":"h@email.com","step":"WORKFLOW","status":"INITIATE","message":"Starting workflow processing. Current state: SF=pending, TeamSlack=pending, HRSlack=pending"}
+{"timestamp":"2026-06-19T08:44:22.774Z","requestId":"a01102ee-667b-4697-bf62-08763dccbae5","employeeEmail":"h@email.com","step":"SUCCESSFACTORS","status":"PENDING","message":"Beginning SuccessFactors write step."}
+{"timestamp":"2026-06-19T08:44:22.815Z","requestId":"a01102ee-667b-4697-bf62-08763dccbae5","employeeEmail":"h@email.com","step":"SUCCESSFACTORS","status":"FAILED","message":"SuccessFactors failed: Simulated SuccessFactors failure (operator enabled)"}
+{"timestamp":"2026-06-19T08:44:22.851Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:22.863Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:26.830Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:44:31.816Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:39.818Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:47.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:44:55.824Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:45:03.831Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:45:11.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:45:19.822Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:45:26.821Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:45:27.828Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:46:26.825Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:46:26.871Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:47:26.817Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:47:26.841Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
+{"timestamp":"2026-06-19T08:48:26.817Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding/a01102ee-667b-4697-bf62-08763dccbae5"}
+{"timestamp":"2026-06-19T08:48:26.819Z","requestId":"N/A","employeeEmail":"N/A","step":"SYSTEM","status":"SUCCESS","message":"GET /api/onboarding"}
